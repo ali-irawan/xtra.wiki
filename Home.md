@@ -1,1 +1,4 @@
-Welcome to the xtra wiki!
+Welcome to the xtra framework wiki!
+
+* Getting Started
+
