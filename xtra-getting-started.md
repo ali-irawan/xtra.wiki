@@ -9,7 +9,7 @@ composer require ali-irawan/xtra
 ```
 Run vendor publish command
 ```
-php artisan vendor:publish
+php artisan vendor:publish --provider="Xtra\Core\XtraFrameworkProvider"
 ```
 Then run your application
 ```
